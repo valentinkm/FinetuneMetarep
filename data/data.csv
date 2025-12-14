@@ -1,0 +1,501 @@
+persona_description,question,likert_response,group_id,trait
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,5,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,5,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,5,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,5,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,5,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,5,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,5,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,5,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,2,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,2,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,5,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,2,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I like order.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,5,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,5,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I get chores done right away.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I avoid philosophical discussions.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,2,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,2,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,4,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,2,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I get chores done right away.,1,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,5,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,5,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I leave my belongings around.,1,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,2,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,4,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I often forget to put things back in their proper place.,1,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I enjoy trying new foods.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I leave my belongings around.,3,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,5,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I do not like art.,4,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I enjoy trying new foods.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I do not like art.,1,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I avoid philosophical discussions.,3,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,4,Group_A,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I have a vivid imagination.,3,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I have a vivid imagination.,1,Group_B,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I am interested in abstract ideas.,1,Group_B,Openness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I often forget to put things back in their proper place.,3,Group_A,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,3,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I am interested in abstract ideas.,4,Group_A,Openness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I keep my things neat and clean.,4,Group_B,Conscientiousness
+"I am a practical, organized person who values routine and reliability, but I tend to stick to what I know rather than seeking out new experiences.",I like order.,4,Group_B,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,1,Group_A,Conscientiousness
+"I am a curious, imaginative person who loves trying new things, but I can be a bit disorganized and sometimes miss deadlines.",I keep my things neat and clean.,2,Group_A,Conscientiousness

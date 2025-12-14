@@ -1,0 +1,12 @@
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+torch
+pandas
+scipy
+datasets
+trl
+peft
+accelerate
+bitsandbytes
+matplotlib
+seaborn
+numpy
